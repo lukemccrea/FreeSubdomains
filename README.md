@@ -44,6 +44,9 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [makes.fyi](https://agentdomains.co)                             | _Free `*.makes.fyi` subdomains (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100_                                                       |
 | [Public Free Suffix](https://publicfreesuffix.org)               | _Free subdomains on six suffixes (is-a.si, no.kg, so.kg, pfsdns.org, nastu.net, tun.re); web console sign-up, REST API and MCP support, must deploy something within 30 days_                                                                    |
 | [prod.page](https://get.prod.page)                               | _Free blitz.cloud account (no card); HTTPS, a sub-address per app and up to 10 DNS records (A/AAAA/CNAME/TXT/MX); host your own site, Docker container or app there or point the name elsewhere; on the Public Suffix List_ |
+| [Public Free Suffix](https://publicfreesuffix.org)               | _Free subdomains on seven suffixes (fs.kg, bg5.net, is-a.si, nastu.net, tun.re, us.mw, pfsdns.org); web console sign-up, REST API and MCP support, must deploy something within 30 days_                                                                    |
+| [does.software](https://does.software)                           | _Free `*.does.software` name with web redirect (3.5 s notice on the free plan) and email forwarding; 1 name free, renewed at no cost every 45 days. Static hosting and direct redirects on paid plans_ |
+| [webly.site](https://webly.ai)                                   | _Must host using Webly (static website hosting for AI agents; every site gets a `name.webly.site` subdomain, 25 sites on the free plan)_ |
 
 # Contributing
 
