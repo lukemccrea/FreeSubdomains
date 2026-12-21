@@ -2,62 +2,59 @@ As a developer, sometimes you need a place to host your project, but you don't w
 
 # Subdomains
 
-| Name                                                             | Requirements                                                                                                                                                                                                                                    |
-| ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [js.org](https://js.org)                                         | _Project must be related to javascript_                                                                                                                                                                                                         |
-| [mod.land](https://mod.land)                                     | _Project must be related to deno_                                                                                                                                                                                                               |
-| [cli.rs](https://github.com/zackify/cli.rs)                      | _For rust-related_                                                                                                                                                                                                                              |
-| [wip.la](https://wip.la)                                         |                                                                                                                                                                                                                                                 |
-| [cluster.ws](https://cluster.ws)                                 |                                                                                                                                                                                                                                                 |
-| [thedev.id](https://thedev.id)                                   |                                                                                                                                                                                                                                                 |
-| [is-a.dev](https://is-a.dev)                                     |                                                                                                                                                                                                                                                 |
-| [is-a-good.dev](https://is-a-good.dev)                           |                                                                                                                                                                                                                                                 |
-| [eu.org](https://eu.org)                                         |                                                                                                                                                                                                                                                 |
-| [is-a-fullstack.dev](https://is-a-fullstack.dev)                 |                                                                                                                                                                                                                                                 |
-| [open-domains.net](https://open-domains.net)                     |                                                                                                                                                                                                                                                 |
-| [js.cool](https://js.cool)                                       |                                                                                                                                                                                                                                                 |
-| [developer.li](https://developer.li/)                            |                                                                                                                                                                                                                                                 |
-| [github.io](https://pages.github.com/)                           | _Must host using Github Pages_                                                                                                                                                                                                                  |
-| [is-an.app](https://is-an.app/)                                  |                                                                                                                                                                                                                                                 |
-| [dee.al](https://github.com/dee-al/domain.dee.al)                |                                                                                                                                                                                                                                                 |
-| [jsid.dev](https://github.com/namdevel/jsid.dev)                 |                                                                                                                                                                                                                                                 |
-| [vercel.com](http://vercel.com/)                                 | _Must host using Vercel_                                                                                                                                                                                                                        |
-| [netlify.com](https://netlify.com)                               | _Must host using Netlify_                                                                                                                                                                                                                       |
-| [replit.com](https://replit.com)                                 | _Must host using Replit_                                                                                                                                                                                                                        |
-| [dual.my](https://dual.my/)                                      |                                                                                                                                                                                                                                                 |
-| [env.pm](https://env.pm)                                         |                                                                                                                                                                                                                                                 |
-| [yeet.su](https://yeet.su/)                                      |                                                                                                                                                                                                                                                 |
-| [getlocalcert.net](https://www.getlocalcert.net)                 | _For private network use only_                                                                                                                                                                                                                  |
-| [ngo.us](https://nic.ngo.us)                                     | _For only verified not-for-profit organizations, NGOs_                                                                                                                                                                                          |
-| [PublicZone.org](https://publiczone.org)                         | Free subdomains across multiple SLDs (.nyc.mn, .cn.st with Mozilla PSL support), funded through charitable donations or the GitHub Developers Program — offering free subdomains to developers who operate a GitHub repository with 100+ stars. |
-| [obl.ong](https://obl.ong)                                       |                                                                                                                                                                                                                                                 |
-| [OpenHost](https://registry.openhost.uk)                         | _Offering subdomains on `prvcy.page`, `16-b.it`, `32-b.it`, `64-b.it` with Mozilla PSL support_                                                                                                                                                 |
-| [pp.ua](https://pp.ua)                                           |                                                                                                                                                                                                                                                 |
-| [us.kg](https://nic.us.kg)                                       | _Requires KYC process and annual renewal_                                                                                                                                                                                                       |
-| [vtxgames.co.uk](https://github.com/vtxgamesofficial/subdomains) | _Project must be a game_                                                                                                                                                                                                                        |
-| [pages.dev](https://pages.cloudflare.com/)                       | _Must host using Cloudflare Pages_                                                                                                                                                                                                              |
-| [workers.dev](https://workers.cloudflare.com/)                   | _Must host using Cloudflare Workers_                                                                                                                                                                                                            |
-| [ing.ng](https://ing.ng)                                         | _Free `*.ing.ng` subdomains with full DNS (A/AAAA/CNAME/MX/TXT/NS/SRV), claimable from the CLI (`npx ingng`), API, or web; no renewal fees_                                                                                                    |
-| [harvis.dev](https://harvis.dev)                                 | _Must host using harvis.dev (free static hosting with `npx harvis`; every site gets a `slug.harvis.page` subdomain)_                                                                                                                                              |
-| [fluxcast.dev](https://github.com/IlyaP358/fluxcast-domains)     | Free GitOps subdomain registry for developers (*.fluxcast.dev)                                                                                                                           |
-| [agentdomains.co](https://agentdomains.co)                       | _Free `*.agentdomains.co` subdomains (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100_                                                 |
-| [makes.fyi](https://agentdomains.co)                             | _Free `*.makes.fyi` subdomains (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100_                                                       |
-| [deed.page](https://deed.page)                                   | _Must host using deed.page (free static hosting published with one HTTP PUT or an MCP call, no signup; every site gets a `slug.deed.page` subdomain)_ |
-| [prod.page](https://get.prod.page)                               | _Free blitz.cloud account (no card); HTTPS, a sub-address per app and up to 10 DNS records (A/AAAA/CNAME/TXT/MX); host your own site, Docker container or app there or point the name elsewhere; on the Public Suffix List_ |
-| [Public Free Suffix](https://publicfreesuffix.org)               | _Free subdomains on seven suffixes (fs.kg, bg5.net, is-a.si, nastu.net, tun.re, us.mw, pfsdns.org); web console sign-up, REST API and MCP support, must deploy something within 30 days_                                                                    |
-| [does.software](https://does.software)                           | _Free `*.does.software` name with web redirect (3.5 s notice on the free plan) and email forwarding; 1 name free, renewed at no cost every 45 days. Static hosting and direct redirects on paid plans_ |
-| [webly.site](https://webly.ai)                                   | _Must host using Webly (static website hosting for AI agents; every site gets a `name.webly.site` subdomain, 25 sites on the free plan)_ |
+## General purpose
+
+| Name | Requirements |
+| --- | --- |
+| [agentdomains.co](https://agentdomains.co) | `*.agentdomains.co` (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100 |
+| [cluster.ws](https://cluster.ws) | — |
+| [dee.al](https://github.com/dee-al/domain.dee.al) | — |
+| [developer.li](https://developer.li/) | — |
+| [dual.my](https://dual.my/) | — |
+| [env.pm](https://env.pm) | — |
+| [eu.org](https://eu.org) | — |
+| [fluxcast.dev](https://github.com/IlyaP358/fluxcast-domains) | GitOps registry for developers (`*.fluxcast.dev`) |
+| [ing.ng](https://ing.ng) | Full DNS (A/AAAA/CNAME/MX/TXT/NS/SRV), claimable from CLI (`npx ingng`), API or web; no renewal fees |
+| [is-a-fullstack.dev](https://is-a-fullstack.dev) | — |
+| [is-a-good.dev](https://is-a-good.dev) | — |
+| [is-a.dev](https://is-a.dev) | — |
+| [is-an.app](https://is-an.app/) | — |
+| [js.cool](https://js.cool) | — |
+| [jsid.dev](https://github.com/namdevel/jsid.dev) | — |
+| [makes.fyi](https://agentdomains.co) | `*.makes.fyi` (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100 |
+| [obl.ong](https://obl.ong) | — |
+| [open-domains.net](https://open-domains.net) | — |
+| [OpenHost](https://registry.openhost.uk) | Offers `prvcy.page`, `16-b.it`, `32-b.it`, `64-b.it` with Mozilla PSL support |
+| [pp.ua](https://pp.ua) | — |
+| [PublicZone.org](https://publiczone.org) | Multiple SLDs (.nyc.mn, .cn.st with PSL support); free to developers with a GitHub repo with 100+ stars |
+| [thedev.id](https://thedev.id) | — |
+| [us.kg](https://nic.us.kg) | Requires KYC and annual renewal |
+| [wip.la](https://wip.la) | — |
+| [yeet.su](https://yeet.su/) | — |
+
+## Hosting included
+
+| Name | Requirements |
+| --- | --- |
+| [github.io](https://pages.github.com/) | Must host using GitHub Pages |
+| [harvis.dev](https://harvis.dev) | Must host using harvis.dev (`npx harvis`; sites get `slug.harvis.page`) |
+| [netlify.com](https://netlify.com) | Must host using Netlify |
+| [pages.dev](https://pages.cloudflare.com/) | Must host using Cloudflare Pages |
+| [replit.com](https://replit.com) | Must host using Replit |
+| [vercel.com](http://vercel.com/) | Must host using Vercel |
+| [workers.dev](https://workers.cloudflare.com/) | Must host using Cloudflare Workers |
+
+## Special use
+
+| Name | Requirements |
+| --- | --- |
+| [cli.rs](https://github.com/zackify/cli.rs) | Rust-related |
+| [getlocalcert.net](https://www.getlocalcert.net) | Private network use only |
+| [js.org](https://js.org) | JavaScript-related |
+| [mod.land](https://mod.land) | Deno-related |
+| [ngo.us](https://nic.ngo.us) | Verified nonprofits/NGOs only |
+| [vtxgames.co.uk](https://github.com/vtxgamesofficial/subdomains) | Games only |
 
 # Contributing
 
-We love it when people contribute to our growing list! If you know of a website to add, create a pull request and add it to the end of the table with any requirements it may have.
-
-For a website to be approved, make sure it meets the following requirements:
-
-- Not on our [denied list](https://github.com/lukemccrea/FreeSubdomains/blob/main/DENIED.md)
-- Provides a custom subdomain at no cost
-- Must let you use your own custom website and cannot be a website builder (eg. Wix.com)
-
-# Contributors
-
-<img src="https://contrib.rocks/image?repo=lukemccrea/freesubdomains" />
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a site. To challenge a denial, see [Appeals](DENIED.md#appeals).
