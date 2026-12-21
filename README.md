@@ -2,7 +2,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 
 ---
 
-*Note: This is an open-source project, maintained through volunteer effort. These peojects are not endorsed or provided by the owner of the repository. Use at your own risk. Additionally, inconsistencies and discrepancies can occur. If you notice an issue, please report it or create a pull reuqest.*
+*Note: This is an open-source project, maintained through volunteer effort. This list is provided for information only. Inclusion is not an endorsement or a guarantee of safety, availability or pricing. These are third-party services with their own terms, and they may change or revoke subdomains at any time. Use at your own risk. Additionally, inconsistencies and discrepancies can occur. If you notice an issue, please report it or create a pull reuqest.*
 
 # Subdomains
 
