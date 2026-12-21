@@ -1,6 +1,9 @@
 As a developer, sometimes you need a place to host your project, but you don't want to pay for a domain. With these sites, you can get a free, short subdomain for you or your project!
 
-*Note: This is an open-source project, maintained through bolunteer effort. These peojects are bot endorsed or provided by the owner of the repository. Use at your own risk. Additionally, inconsistencies and discrepancies can occur. If you noticr an issue, please report it or create a pull reuqest.*
+---
+
+*Note: This is an open-source project, maintained through volunteer effort. These peojects are not endorsed or provided by the owner of the repository. Use at your own risk. Additionally, inconsistencies and discrepancies can occur. If you notice an issue, please report it or create a pull reuqest.*
+
 # Subdomains
 
 ## General purpose
