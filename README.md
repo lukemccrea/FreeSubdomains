@@ -11,7 +11,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | Name | Requirements |
 | --- | --- |
 | [agentdomains.co](https://agentdomains.co) | `*.agentdomains.co` (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100 |
-| [cluster.ws](https://cluster.ws) | — |
+| [cluster.ws](https://cluster.ws) - *Temporarily Unavailable* | — |
 | [dee.al](https://github.com/dee-al/domain.dee.al) | — |
 | [developer.li](https://developer.li/) | — |
 | [dual.my](https://dual.my/) | — |
@@ -33,7 +33,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [PublicZone.org](https://publiczone.org) | Multiple SLDs (.nyc.mn, .cn.st with PSL support); free to developers with a GitHub repo with 100+ stars |
 | [thedev.id](https://thedev.id) | — |
 | [us.kg](https://nic.us.kg) | Requires KYC and annual renewal |
-| [wip.la](https://wip.la) | — |
+| [wip.la](https://wip.la)  - *Temporarily Unavailable* | — |
 | [yeet.su](https://yeet.su/) | — |
 
 ## Hosting included
