@@ -44,6 +44,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [harvis.dev](https://harvis.dev) | Must host using harvis.dev (`npx harvis`; sites get `slug.harvis.page`) |
 | [netlify.com](https://netlify.com) | Must host using Netlify |
 | [pages.dev](https://pages.cloudflare.com/) | Must host using Cloudflare Pages |
+| [plankhot.xyz](https://plankhot.xyz/) | Must host using PlankHot (free static sites, GitHub login) |
 | [replit.com](https://replit.com) | Must host using Replit |
 | [vercel.com](http://vercel.com/) | Must host using Vercel |
 | [workers.dev](https://workers.cloudflare.com/) | Must host using Cloudflare Workers |
