@@ -13,7 +13,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [agentdomains.co](https://agentdomains.co) | `*.agentdomains.co` (A/AAAA/CNAME/TXT/NS, auto-HTTPS proxy, forwarding), claimed from a CLI or MCP server; email confirmation, 10 names free, optional Pro plan $5/mo for 100 |
 | [cluster.ws](https://cluster.ws) - *Temporarily Unavailable* | — |
 | [coml.lc](https://coml.lc) | `*.coml.lc`, 2 names free, full DNS (A/AAAA/CNAME/MX/TXT/SRV), Dynamic DNS, redirects, MCP server for AI clients; no card, no renewals |
-|[dee.al](https://github.com/dee-al/domain.dee.al) | — |
+| [dee.al](https://github.com/dee-al/domain.dee.al) | — |
 | [developer.li](https://developer.li/) | — |
 | [dual.my](https://dual.my/) | — |
 | [env.pm](https://env.pm) | — |
