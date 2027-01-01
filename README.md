@@ -17,6 +17,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [dual.my](https://dual.my/) | — |
 | [env.pm](https://env.pm) | — |
 | [eu.org](https://eu.org) | — |
+| [eu1z.com](https://eu1z.com) | `*.eu1z.net`, `.eu1z.app`, `.eu1z.dev` or `.eu1z.io`; GitHub sign-in, and the site must be hosted on GitHub Pages, Cloudflare Pages, Netlify, Vercel or Railway |
 | [fluxcast.dev](https://github.com/IlyaP358/fluxcast-domains) | GitOps registry for developers (`*.fluxcast.dev`) |
 | [ing.ng](https://ing.ng) | Full DNS (A/AAAA/CNAME/MX/TXT/NS/SRV), claimable from CLI (`npx ingng`), API or web; no renewal fees |
 | [is-a-fullstack.dev](https://is-a-fullstack.dev) | — |
