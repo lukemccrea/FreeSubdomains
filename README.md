@@ -38,6 +38,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [us.kg](https://nic.us.kg) | Requires KYC and annual renewal |
 | [wip.la](https://wip.la)  - *Temporarily Unavailable* | — |
 | [yeet.su](https://yeet.su/) | — |
+| [zonu.org](https://nic.zonu.org) | Requires a free account (no KYC or phone), 4+ character names, and free annual renewal (limit 3 subdomains) |
 
 ## Hosting included
 
