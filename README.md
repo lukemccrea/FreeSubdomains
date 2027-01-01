@@ -35,7 +35,7 @@ As a developer, sometimes you need a place to host your project, but you don't w
 | [us.kg](https://nic.us.kg) | Requires KYC and annual renewal |
 | [wip.la](https://wip.la)  - *Temporarily Unavailable* | — |
 | [yeet.su](https://yeet.su/) | — |
-| [zonu.org](https://nic.zonu.org) | Up to 3 free subdomains on `zonu.org`, `lo.mk`, `0484848.xyz`, and `4242000.xyz` (4+ chars, 12-month renewal); includes DNS (incl. NS/wildcard), DDNS, REST API, DNSSEC, auto TLS, and a built-in site builder (3 free sites, unlimited pages). |
+| [zonu.org](https://nic.zonu.org) | Free: up to 3 subdomains on `zonu.org`, `lo.mk`, `0484848.xyz`, and `4242000.xyz` (4+ chars, 12-month renewal), DNS (A/AAAA/CNAME/TXT/NS/wildcard), DDNS, REST API, DNSSEC, auto TLS, and built-in site builder & hosting (`builtwith.zonu.org` or custom domain; 3 sites, unlimited pages, 20 blocks). Optional Premium ($3/mo or $18/yr): 10 domains, 50 sites, 17 DNS types, and custom-domain mail via roxm.top. |
 
 ## Hosting included
 
